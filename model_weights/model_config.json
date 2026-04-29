@@ -1,0 +1,14 @@
+{
+    "num_features": 18,
+    "window_size": 30,
+    "rul_cap": 125,
+    "d_model": 128,
+    "nhead": 8,
+    "num_layers": 4,
+    "dim_ff": 512,
+    "dropout": 0.15,
+    "ae_input_dim": 540,
+    "stat_features": 6,
+    "fusion_dim": 224,
+    "samples_per_epoch": 500000
+}

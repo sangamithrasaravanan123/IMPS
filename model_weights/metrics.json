@@ -1,0 +1,18 @@
+{
+    "rmse": 8.174137305607116,
+    "mae": 5.793939113616943,
+    "r2": 0.8672630190849304,
+    "mape": 152962768.0,
+    "total_params": 924225,
+    "training_time_min": 81.76317555904389,
+    "eval_time_min": 4.209064451853434,
+    "best_val_loss": 27.97227455207498,
+    "epochs_trained": 58,
+    "datasets": [
+        "N-CMAPSS_DS01-005.h5",
+        "N-CMAPSS_DS02-006.h5",
+        "N-CMAPSS_DS03-012.h5"
+    ],
+    "train_windows": 15740751,
+    "test_windows": 8240158
+}
